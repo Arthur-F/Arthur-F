@@ -7,7 +7,7 @@ alongside the work itself.
 **Where I operate:**
 - Product and delivery with a technical focus
 - AI integration and how it changes the way software gets built
-- Across business and engineering without losing either side
+- Comfortable operating across business and engineering
 
 **Hands-on with:**
 `APIs & integrations` `SQL & data` `AWS / GCP` `LLMs & prompting`
