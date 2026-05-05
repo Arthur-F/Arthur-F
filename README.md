@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hey, I'm [Name]
 
-<!--
-**Arthur-F/Arthur-F** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on how AI systems get built and shipped.
+Product and delivery background, with a technical side that has grown
+alongside the work itself.
 
-Here are some ideas to get you started:
+**Where I operate:**
+- Product and delivery with a technical focus
+- AI integration and how it changes the way software gets built
+- Across business and engineering without losing either side
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Hands-on with:**
+`APIs & integrations` `SQL & data` `AWS / GCP` `LLMs & prompting`
+
+Currently exploring: AI system architecture and agentic workflows
