@@ -1,4 +1,4 @@
-## Hey, I'm [Name]
+## Hey, I'm Arthur
 
 Focused on how AI systems get built and shipped.
 Product and delivery background, with a technical side that has grown
